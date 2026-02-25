@@ -1,10 +1,22 @@
 export const aboutMeData = [
 	{
+		id: 0,
+		bio: "Full Stack Developer | MERN Enthusiast | Problem Solver",
+	},
+	{
 		id: 1,
-		bio: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt totam dolorum, ducimus obcaecati, voluptas facilis molestias nobis ut quam natus similique inventore excepturi optio ipsa deleniti fugit illo. Unde, amet! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsum illo necessitatibus perspiciatis! Aperiam perferendis labore temporibus, eos culpa corporis recusandae quas, fuga voluptatibus nesciunt odit libero tenetur neque consequatur ea.',
+		bio: "Hi, I’m Arpit Raj, a passionate Full Stack Developer with strong expertise in the MERN stack (MongoDB, Express.js, React.js, Node.js). I love building scalable, responsive, and user-friendly web applications that solve real-world problems.",
 	},
 	{
 		id: 2,
-		bio: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta?',
+		bio: "I have experience working across both frontend and backend, ensuring seamless integration between design and functionality. From creating pixel-perfect UIs with React and Tailwind CSS to developing robust RESTful APIs with Node.js and Express, I thrive in the complete development cycle.",
 	},
+	{
+		id: 3,
+		bio: "Currently, I’m expanding my knowledge in system design, data structures & algorithms, and exploring best practices in performance optimization and deployment. My goal is to continuously grow as a developer and contribute to impactful projects.",
+	},
+	{
+		id: 4,
+		bio: "Beyond coding, I enjoy exploring new technologies, solving coding challenges, and working on innovative ideas.",
+	}
 ];
